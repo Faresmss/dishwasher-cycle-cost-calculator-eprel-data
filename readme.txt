@@ -71,6 +71,10 @@ In line with WordPress.org directory guideline 10, **no link is displayed by def
 * Medians, not promises: within a class, models differ from the median. For a specific model, the EPREL sheet reached via the QR code on its label gives exact values.
 * Detergent, salt, rinse aid and maintenance are not counted: an all-in cycle costs more than the electricity + water pair calculated here.
 
+== Screenshots ==
+
+1. The calculator as visitors see it: energy class A to G, cycles per week, editable electricity and water prices, instant cost per cycle and per year from EPREL medians.
+
 == Installation ==
 
 1. In WordPress admin, go to Plugins > Add New, search for the plugin, then click Install and Activate. (Or upload the ZIP via Plugins > Add New > Upload Plugin.)
