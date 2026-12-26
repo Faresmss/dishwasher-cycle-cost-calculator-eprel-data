@@ -4,7 +4,7 @@ Tags: dishwasher, consumption, energy, calculator, eprel
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -13,6 +13,10 @@ Estimated cost of a dishwasher cycle (electricity + water) by energy class, from
 == Description ==
 
 How much does a dishwasher cycle really cost your readers, with their energy class and their tariffs? This plugin displays a simple, instant calculator (in French): the visitor picks an energy class (A to G), a number of cycles per week, and electricity and water prices, and gets the cost per cycle, the cost per year, and the kWh and litres used.
+
+= Online calculator and full study =
+
+The same calculator is available online in French: [calculateur du coût d'un cycle de lave-vaisselle](https://www.lavevaissellepratique.com/p/calculateur-combien-coute-un-cycle-de.html). The complete EPREL study behind the figures (7,988 models, medians by energy class, method and limits) is published here: [étude de consommation des lave-vaisselle, données EPREL](https://www.lavevaissellepratique.com/2026/11/etude-consommation-lave-vaisselle-eprel.html).
 
 = Sourced figures, not estimates =
 
@@ -107,6 +111,9 @@ The single settings option created by the plugin is deleted. No table is created
 
 == Changelog ==
 
+= 1.0.1 =
+* Added links to the online calculator and the full EPREL study in the plugin description. No functional change.
+
 = 1.0.0 =
 * First public release.
 * Cost per cycle and per year calculator (electricity + water) from EPREL medians by energy class (7,988 models, 13-14 place settings, JeChange's published extraction, DOI 10.5281/zenodo.24608613).
@@ -115,6 +122,9 @@ The single settings option created by the plugin is deleted. No table is created
 * No external call, no cookie, no tracking.
 
 == Upgrade Notice ==
+
+= 1.0.1 =
+Documentation links only; no functional change.
 
 = 1.0.0 =
 First public release.
