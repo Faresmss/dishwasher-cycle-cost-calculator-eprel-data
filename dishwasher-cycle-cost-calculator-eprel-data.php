@@ -3,7 +3,7 @@
  * Plugin Name:       Dishwasher Cycle Cost Calculator (EPREL data)
  * Plugin URI:        https://www.lavevaissellepratique.com/p/calculateur-combien-coute-un-cycle-de.html
  * Description:       Estimates the cost of a dishwasher cycle (electricity + water) from EPREL medians by energy class and user prices. Shortcode and block, no external call or tracking. French interface.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Author:            Abdelkader Slimani
  * Author URI:        https://www.lavevaissellepratique.com/
  * License:           GPLv2 or later
@@ -34,7 +34,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'LVP_EPREL_VERSION', '1.0.0' );
+define( 'LVP_EPREL_VERSION', '1.0.1' );
 define( 'LVP_EPREL_OPTION', 'lvp_eprel_reglages' );
 
 require_once plugin_dir_path( __FILE__ ) . 'includes/calcul.php';
